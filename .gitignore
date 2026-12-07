@@ -1,0 +1,22 @@
+# MATLAB editor and autosave files
+*.asv
+*.m~
+*.mlx.autosave
+
+# Python bytecode and test cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# MATLAB-generated build and cache directories
+codegen/
+slprj/
+
+# Compiled MATLAB extensions and generated toolbox/package archives
+*.mex*
+*.mltbx
+*.mlappinstall
+
+# OS metadata
+.DS_Store
+Thumbs.db
