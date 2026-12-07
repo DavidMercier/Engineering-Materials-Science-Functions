@@ -1,38 +1,49 @@
-MATLAB Functions
-===============
+Engineering & Materials Science Functions (MATLAB/Python)
+==========================================================
 
-A collection of MATLAB functions and scripts for engineering and materials
-science calculations, including contact mechanics, mechanics, crystal
-properties, color conversion, temperature conversion, and rule of mixtures.
-The folders also contain reference spreadsheets, figures, and documents used
-by some of the examples.
+MATLAB and Python utilities for engineering and materials-science calculations,
+including contact mechanics, material properties, and EBSD.
+
+**Keywords:** MATLAB, Python, engineering, materials science, contact mechanics,
+indentation, material properties, thin films, EBSD, numerical methods.
+
+Overview
+--------
+
+The repository contains MATLAB source files and corresponding Python
+implementations, organized by topic. Reference spreadsheets, figures, and
+documents are included where used by examples.
 
 Getting started
 ---------------
 
-1. Install MATLAB. The code was developed with MATLAB R2014a and R2015a; see
-   ``REQUIREMENTS.md`` for dependency details and compatibility notes.
-2. In MATLAB, change the current folder to this repository and add its
-   subfolders to the path for the current session::
+MATLAB
+~~~~~~
 
-      addpath(genpath(pwd))
+From the repository root, add the function folders to the MATLAB path for the
+current session::
 
-3. Browse the category folders and call the function you need. Some scripts
-   open figures or interactively prompt for input. The ``mtex_scripts`` demo
-   requires MTEX and EBSD data; it is not needed for the other folders.
+   addpath(genpath(pwd))
 
-Python equivalents
-------------------
+The code was developed with MATLAB R2014a and R2015a. See
+``REQUIREMENTS.md`` for compatibility notes and optional MATLAB dependencies.
 
-Python versions of the MATLAB files are provided alongside the originals as
-``.py`` files. Install their shared dependencies from the repository root::
+Python
+~~~~~~
+
+Install the shared Python dependencies from the repository root::
 
    python -m pip install -r requirements.txt
 
-The Python modules use Python-friendly function names. A small number of
-MATLAB filenames that are not valid Python module names use a readable
-alternative; see the module filenames in each folder. The EBSD example has
-separate Python-specific requirements documented in ``REQUIREMENTS.md``.
+Then import a module from the repository root, for example::
+
+   from colorConversion.Hex2RGB import Hex2RGB
+   print(Hex2RGB("#FF0000"))
+
+The Python files are placed alongside their MATLAB counterparts. A few
+filenames that are not valid Python module names have readable Python
+alternatives. The EBSD example has separate optional dependencies; see
+``REQUIREMENTS.md``.
 
 Contents
 --------
@@ -45,25 +56,26 @@ Contents
 * ``mathematics`` - general mathematical utilities.
 * ``mechanic`` - mechanics, multilayer strain, and thin-film cracking.
 * ``mechanicalContact`` - indentation, contact mechanics, and tribometry.
-* ``mtex_scripts`` - EBSD analysis examples using MTEX.
+* ``mtex_scripts`` - EBSD analysis examples.
 * ``platesShells`` - plate and shell calculations.
 * ``ruleMixtures`` - mixture-model calculations.
 * ``temperatureConversion`` - temperature-unit conversions.
 
-Requirements
-------------
+Notes
+-----
 
-See ``REQUIREMENTS.md`` for MATLAB release information, optional dependencies,
-and notes about the example scripts.
+The MTEX demo has a Python counterpart based on ``orix`` for loading and
+visualizing supported EBSD files. MTEX's interactive wizard, grain
+reconstruction, and grain-boundary analysis are not directly ported. Install
+the optional Python dependency with::
 
-License
--------
+   python -m pip install -r requirements-ebsd.txt
 
-The repository includes a ``LICENSE`` file. Third-party components may have
-their own license terms; for example, see
-``crystalProperties/ThirdPartyCode/plotxx/license.txt``.
+See ``REQUIREMENTS.md`` for MATLAB/Python dependency details and known limits.
 
-Author
-------
+License and attribution
+-----------------------
 
-David Mercier - david9684@gmail.com
+See ``LICENSE`` for the project license. Third-party components may have
+separate terms; for example, ``crystalProperties/ThirdPartyCode/plotxx`` has
+its own license file. Written by David Mercier.
