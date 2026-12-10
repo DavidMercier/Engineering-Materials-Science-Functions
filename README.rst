@@ -58,7 +58,8 @@ Contents
 * ``mechanicalContact`` - indentation, contact mechanics, and tribometry.
 * ``mtex_scripts`` - EBSD analysis examples.
 * ``platesShells`` - plate and shell calculations.
-* ``ruleMixtures`` - mixture-model calculations.
+* ``ruleMixtures`` - mixture-model calculations (Voigt/Reuss/VRH, Halpin-Tsai,
+  Hashin, Hashin-Shtrikman bounds, Hirsch, Guth-Gold, and Vegard's law).
 * ``temperatureConversion`` - temperature-unit conversions.
 
 Notes
